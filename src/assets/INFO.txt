@@ -1,0 +1,1 @@
+ONLY FOR Images, icons, and other static files.
